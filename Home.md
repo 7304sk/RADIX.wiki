@@ -1,1 +1,2 @@
-Welcome to the RADIX wiki!
+Manual https://radix.shoalwave.net/
+
